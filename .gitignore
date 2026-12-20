@@ -1,0 +1,9 @@
+# Local brainstorming and visual-companion state
+.superpowers/
+
+# Design documents and implementation plans
+docs/specs/
+docs/plans/
+
+# Project-local git worktrees
+.worktrees/
